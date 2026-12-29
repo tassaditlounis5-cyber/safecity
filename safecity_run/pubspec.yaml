@@ -1,0 +1,30 @@
+name: safecity
+description: SafeCity - Signalez, Partagez, Résolvez. Application mobile de signalement d'incidents locaux.
+publish_to: 'none'
+version: 0.2.0+2
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2          # gestion d'état
+  go_router: ^14.2.0        # navigation
+  google_fonts: ^6.2.1      # police Poppins
+  flutter_map: ^7.0.2       # carte OpenStreetMap (gratuite, sans clé)
+  latlong2: ^0.9.1
+  geolocator: ^13.0.1       # GPS
+  camera: ^0.11.0           # caméra du téléphone pour la détection IA
+  image_picker: ^1.1.2      # caméra / galerie
+  http: ^1.2.2              # appels vers l'API FastAPI
+  shared_preferences: ^2.3.2 # mémorise la session et l'adresse du serveur
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,17 @@
+rules_version = '2';
+
+// Règles de sécurité Firestore — SafeCity
+//
+// Toutes les lectures/écritures passent par le backend FastAPI, qui utilise le SDK « admin »
+// (le SDK admin ignore ces règles). Les applications clientes (Flutter, navigateur) n'ont donc
+// AUCUN accès direct à la base : c'est le backend qui applique les rôles
+// (citoyen / authenticité / administrateur) et la clé secrète de chaque caméra.
+//
+// À coller dans Firebase Console > Firestore Database > Règles.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

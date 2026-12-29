@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pyjwt>=2.8
+# Mode Firestore (production) uniquement :
+# firebase-admin>=6.5
+# Détection IA (caméra du téléphone) : YOLOv8-pose, modèle téléchargé au premier lancement.
+ultralytics>=8.3
