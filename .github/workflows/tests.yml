@@ -1,4 +1,4 @@
-name: Tests API et règles de détection
+﻿name: Tests API et règles de détection
 on: [push, pull_request]
 permissions:
   contents: read
@@ -13,5 +13,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install fastapi python-multipart pyjwt pytest httpx
+      - run: python -m pip install fastapi python-multipart pyjwt pytest httpx Pillow
       - run: python -m pytest -q -rs
